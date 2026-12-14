@@ -1,7 +1,7 @@
 url: https://grafana.3s-labo.com
-status: down
-code: 500
-responseTime: 19639
-lastUpdated: 2026-12-14T10:25:57.070Z
+status: up
+code: 200
+responseTime: 910
+lastUpdated: 2026-12-14T21:43:15.783Z
 startTime: 2026-05-08T04:20:35.391Z
 generator: Upptime <https://github.com/upptime/upptime>
